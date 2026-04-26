@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  background-color: hsl(40, 98%, 82%);
+  color: hsl(0, 0%, 7%);
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 350px;
+  background-color: hsl(0, 0%, 100%);
+  border: 2px solid hsl(0, 0%, 7%);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0 hsl(0, 0%, 7%);
+}
+
+.card__image {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card__category {
+  width: fit-content;
+  padding: 6px 12px;
+  background-color: hsl(40, 98%, 82%);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.card__date {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.card__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.card__title:hover,
+.card__title:focus {
+  color: hsl(40, 98%, 45%);
+  outline: 2px solid hsl(0, 0%, 7%);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.card__description {
+  margin: 0;
+  color: hsl(0, 0%, 42%);
+  line-height: 1.5;
+}
+
+.card__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.card__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.card__author-name {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+@media (max-width: 400px) {
+  .card {
+    max-width: 320px;
+    padding: 18px;
+  }
+
+  .card__title {
+    font-size: 21px;
+  }
+}
